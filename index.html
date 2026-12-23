@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Petroua: mosaic floors from Paphos</title>
+<meta name="description" content="Hand-cut mosaic floors and nameplates from Paphos, Cyprus. Design a floor, see your name laid in stone, or book a class. A concept website by Muhammad Aawaiz Ijaz.">
+<meta name="author" content="Muhammad Aawaiz Ijaz">
+<meta name="theme-color" content="#cfe9ef">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://petroua-mosaics.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Petroua: mosaic floors from Paphos">
+<meta property="og:description" content="Thousands of small 3D stones turn into a sea, an olive tree and a floor you design yourself. A concept mosaic studio by Muhammad Aawaiz Ijaz.">
+<meta property="og:url" content="https://petroua-mosaics.vercel.app/">
+<meta property="og:image" content="https://petroua-mosaics.vercel.app/img/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght,FLAR,VOLM@300..800,0..100,0..100&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14233f;--chalk:#f3f6f4;--white:#fff;--smalt:#1d4a8f;--sea:#17707f;--gold:#f0b429;--jasper:#b5321f;--olive:#dfe6b4;--sky:#cfe9ef;--line:#14233f2b;--pad:clamp(20px,5.4vw,96px);--cut:polygon(0 5%,99.2% 0,100% 95%,.8% 100%);color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:0}
+body{font:400 1.0625rem/1.6 Commissioner,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--sky);overflow-x:clip}
+h1,h2,h3,.big{font-variation-settings:"FLAR" 100,"VOLM" 100;font-weight:640;line-height:1.02;letter-spacing:-.018em;text-wrap:balance}
+h1{font-size:clamp(2.9rem,min(6.5vw,11.6vh),6.6rem);line-height:.95;letter-spacing:-.028em}
+h2{font-size:clamp(2.1rem,min(4.1vw,7.6vh),4rem)}
+h3{font-size:1.4rem;line-height:1.15;letter-spacing:-.008em}
+p{text-wrap:pretty}a{color:inherit;text-underline-offset:.2em}ul,ol{list-style:none;padding:0}button,input,select{font:inherit;color:inherit}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--jasper);outline-offset:3px}
+.skip{position:fixed;left:12px;top:-80px;z-index:60;background:var(--ink);color:#fff;padding:12px 18px}.skip:focus{top:12px}
+#stage,#poster{position:fixed;inset:0;width:100%;height:100%;height:100lvh}#stage{opacity:0;transition:opacity .7s}#stage.on{opacity:1}#poster img{width:100%;height:100%;object-fit:cover}
+main{position:relative;z-index:1}
+/* crooked, like the stones */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7em 1.5em;border:0;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;clip-path:var(--cut);transition:background .2s,clip-path .3s}
+.btn:hover{clip-path:polygon(0 0,100% 4%,99.2% 100%,0 96%)}.btn:focus-visible{outline-offset:-6px;outline-color:var(--gold)}
+.btn.red{background:var(--jasper)}.btn.red:hover{background:#9c2818}.btn.pale{background:#ffffffd9;color:var(--ink)}.btn.pale:hover{background:#fff}.btn.gold{background:var(--gold);color:var(--ink)}.btn.gold:hover{background:#ffc845}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* top of the page */
+.top{position:absolute;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:clamp(18px,2.4vw,38px);padding:26px var(--pad)}
+.mark{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;font-size:1.65rem;font-weight:700;font-variation-settings:"FLAR" 100,"VOLM" 100;letter-spacing:-.02em}
+.mark svg{width:34px;height:34px}.top nav{display:flex;gap:inherit}.top nav a{text-decoration:none;font-weight:500;padding:8px 0;border-bottom:2px solid transparent}.top nav a:hover{border-color:currentColor}
+/* stops: words on bare plaster, the picture beside them */
+.stop{min-height:100vh;min-height:100svh;display:flex;align-items:flex-start;padding:clamp(96px,15.5vh,180px) var(--pad) 90px}.stop.build{align-items:center;padding-block:60px}.stop>div{width:min(100%,34rem)}.stop.right{justify-content:flex-end}.sheet{background:#fffffff2;padding:clamp(24px,2.8vw,44px);clip-path:polygon(0 .8%,99.4% 0,100% 99.4%,.7% 100%)}
+.stop h1+p,.stop h2+p{margin-top:1.3rem}.stop p{font-size:1.16rem;max-width:33rem}.stop .row{margin-top:2rem}.gap{height:62vh}
+.facts{margin-top:1.9rem;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:6px 34px}.facts div{display:grid}.facts dt{font-size:.98rem}.facts dd{margin:0;font-weight:680;font-size:1.36rem;font-variation-settings:"FLAR" 100;order:-1}
+.kinds{margin-top:1.7rem;display:grid;gap:12px}.kinds li{display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:start}.kinds i{width:26px;height:26px;margin-top:3px;clip-path:polygon(6% 0,100% 8%,94% 100%,0 92%)}
+/* solid sections */
+.solid{background:var(--chalk);padding:clamp(84px,10vw,150px) var(--pad)}.solid.white{background:#fff}.solid.sea{background:#0f5563;color:#fff}.solid.olive{background:var(--olive)}.solid.ink{background:var(--ink);color:#fff}
+.head{max-width:47rem;margin-bottom:clamp(38px,5vw,70px)}.head p{margin-top:1.2rem;font-size:1.16rem;max-width:38rem}
+.band{height:46px;background:var(--stones) 0 0/auto 46px repeat-x #b9b4a6}
+/* the five steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(14px,1.6vw,26px)}.steps img{width:100%;aspect-ratio:4/5;object-fit:cover;clip-path:polygon(0 1.5%,99% 0,100% 98.5%,1% 100%)}.steps li:nth-child(even) img{clip-path:polygon(1% 0,100% 1.5%,99% 100%,0 98.5%)}.steps h3{margin:20px 0 8px}.steps p{font-size:1rem}.steps b{display:block;font-weight:600;margin-top:10px;font-size:1rem}
+/* lay it yourself */
+.try{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);gap:clamp(28px,4.4vw,76px);align-items:center}
+#bench{display:block;width:100%;height:auto;aspect-ratio:11/7;touch-action:pan-y;cursor:crosshair;background:#cbc5b6}#bench.busy{touch-action:none}
+.tones{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0}.tones button{width:50px;height:50px;border:0;cursor:pointer;background:var(--c);clip-path:polygon(6% 0,100% 7%,95% 100%,0 94%);position:relative}.tones button[aria-pressed=true]::after{content:"";position:absolute;inset:15px;background:#fff;clip-path:inherit}.tones button[data-tone=chalk][aria-pressed=true]::after{background:var(--ink)}.tones button:focus-visible{outline-offset:-7px;outline-color:#fff}
+.count{margin-top:18px;font-weight:600}
+/* stones */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}.chips button{min-height:46px;padding:.4em 1.15em;border:0;background:#14233f14;cursor:pointer;clip-path:var(--cut);font-weight:550}.chips button:hover{background:#14233f26}.chips button[aria-pressed=true]{background:var(--ink);color:#fff}.chips button:focus-visible{outline-offset:-5px}
+#quarry{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(26px,3vw,46px) clamp(16px,2vw,32px)}#quarry li{transition:opacity .3s}#quarry li.off{opacity:.16}#quarry img{width:100%;aspect-ratio:4/3;object-fit:cover}#quarry h3{margin:14px 0 4px}#quarry p{font-size:1rem;line-height:1.5}#quarry small{font-size:1rem;font-weight:600;display:block}
+/* builders */
+.panel{background:#fff;padding:clamp(22px,2.3vw,34px);width:min(100%,31rem)!important;clip-path:polygon(0 .4%,99.6% 0,100% 99.7%,.5% 100%)}.panel h2{font-size:clamp(1.8rem,2.6vw,2.5rem)}.panel .say{font-size:1.04rem;margin-top:.7rem}
+fieldset{border:0;padding:0;min-width:0;margin-top:20px}legend,.lab{font-weight:640;margin-bottom:9px;padding:0;display:block}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pick.four{grid-template-columns:repeat(4,1fr)}.pick.five{grid-template-columns:repeat(5,1fr)}.pick label{position:relative;cursor:pointer}.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.pick span{display:grid;gap:7px;padding:8px 8px 9px;background:#eef1f0;font-size:.98rem;font-weight:520;clip-path:polygon(0 2%,99% 0,100% 98%,1% 100%);line-height:1.2}.pick canvas{width:100%;aspect-ratio:9/5;object-fit:cover;display:block}.pick .sw{display:flex;height:26px;gap:2px}.pick .sw i{flex:1;box-shadow:inset 0 0 0 1px #ffffff40}.pick input:checked+span{background:var(--ink);color:#fff}.pick label:hover input:not(:checked)+span{background:#dfe5e4}.pick input:focus-visible+span{outline:3px solid var(--jasper);outline-offset:-4px}
+.slide{display:grid;grid-template-columns:4.6rem 1fr 4.2rem;gap:14px;align-items:center;margin-top:6px}.slide output{font-weight:640;text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;width:100%;height:36px;background:none;cursor:pointer}input[type=range]::-webkit-slider-runnable-track{height:10px;background:var(--stones) 0 0/auto 10px repeat-x #b9b4a6}input[type=range]::-moz-range-track{height:10px;background:var(--stones) 0 0/auto 10px repeat-x #b9b4a6}input[type=range]::-webkit-slider-thumb{appearance:none;width:26px;height:28px;margin-top:-9px;background:var(--ink);clip-path:polygon(8% 0,100% 8%,92% 100%,0 92%)}input[type=range]::-moz-range-thumb{width:26px;height:28px;border:0;border-radius:0;background:var(--ink)}
+.sum{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}.sum p{font-size:1rem;line-height:1.4}.sum .big{font-size:2.3rem;display:block;line-height:1}
+.text{width:100%;height:58px;border:2px solid var(--ink);background:#fff;padding:0 16px;font-size:1.35rem;font-weight:600;border-radius:0}.hint{font-size:.98rem;margin-top:7px;min-height:1.5em}
+#names{color:#fff}#names .panel{color:var(--ink)}
+/* classes */
+.classes{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:clamp(30px,5vw,84px);align-items:start}
+.class{display:grid;grid-template-columns:clamp(110px,13vw,190px) 1fr;gap:clamp(18px,2.2vw,34px);padding:26px 0;border-top:1px solid #ffffff40;width:100%;text-align:left;background:none;border-width:1px 0 0;color:inherit;cursor:pointer;align-items:center}.class:last-child{border-bottom:1px solid #ffffff40}.class img{width:100%;aspect-ratio:1;object-fit:cover;clip-path:polygon(0 2%,98% 0,100% 98%,2% 100%)}.class p{margin-top:8px}.class b{display:block;margin-top:10px;font-weight:600}.class[aria-pressed=true] h3::after{content:" (chosen)";font-weight:500;font-size:1.05rem;color:var(--gold)}.class:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+.book{background:#fff;color:var(--ink);padding:clamp(24px,2.6vw,38px);clip-path:polygon(0 .5%,99.5% 0,100% 99.6%,.6% 100%);position:sticky;top:34px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.days button{border:0;background:#eef1f0;padding:9px 2px 10px;cursor:pointer;line-height:1.2;clip-path:polygon(3% 0,100% 3%,97% 100%,0 97%);font-size:.98rem}.days b{display:block;font-size:1.35rem;font-weight:680}.days button[aria-pressed=true]{background:var(--ink);color:#fff}.days button:disabled{opacity:.38;cursor:not-allowed}.days button:focus-visible{outline-offset:-4px}
+.num{display:flex;align-items:center;gap:16px}.num button{width:46px;height:46px;border:0;background:#eef1f0;font-size:1.5rem;line-height:1;cursor:pointer;clip-path:polygon(6% 0,100% 6%,94% 100%,0 94%)}.num button:hover{background:#dfe5e4}.num b{min-width:1.6em;text-align:center;font-size:1.35rem}
+/* where to see the old ones */
+.see{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(30px,3.6vw,58px) clamp(20px,2.4vw,40px)}.see li{grid-column:span 4;border-top:3px solid var(--ink);padding-top:16px}.see li:nth-child(1),.see li:nth-child(2){grid-column:span 6}.see li:nth-child(1) h3,.see li:nth-child(2) h3{font-size:clamp(1.6rem,2.5vw,2.4rem)}.see img{display:block;width:132px;height:132px;margin-bottom:18px;clip-path:polygon(0 2%,98% 0,100% 98%,2% 100%)}.see li:nth-child(1) img,.see li:nth-child(2) img{width:190px;height:190px}.see p{margin-top:10px;max-width:36rem}.see b{display:block;margin-top:12px;font-weight:600;font-size:1rem}
+.go{margin-top:clamp(40px,5vw,70px);display:flex;flex-wrap:wrap;gap:18px 60px}.go p{max-width:30rem}
+/* questions */
+.ask{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(30px,5vw,90px)}details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;font-size:1.22rem;font-weight:620;position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"";position:absolute;right:8px;top:27px;width:16px;height:16px;background:var(--jasper);clip-path:polygon(8% 0,100% 8%,92% 100%,0 92%);transition:transform .3s}details[open] summary::after{transform:rotate(45deg) scale(.7)}details p{padding:0 44px 24px 0;max-width:42rem}
+.end{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(30px,5vw,84px)}.end h2{font-size:clamp(2rem,3.6vw,3.4rem)}.end p+p{margin-top:.8rem}.end dl{display:grid;gap:6px}.end dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #ffffff33;padding-bottom:6px}.end dd{margin:0}.end h3{margin-bottom:14px}
+footer{margin-top:clamp(56px,7vw,100px);padding-top:26px;border-top:1px solid #ffffff33;display:flex;flex-wrap:wrap;gap:14px 60px;justify-content:space-between;font-size:1rem}footer p{max-width:42rem}
+/* nine stones: the menu */
+#nine{position:fixed;left:max(8px,calc(var(--pad)/2 - 33px));bottom:22px;z-index:20;border:0;background:#cbc5b6;padding:8px 8px 5px;display:grid;justify-items:center;gap:4px;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .35s,transform .35s,visibility .35s;clip-path:polygon(0 3%,99% 0,100% 97%,1% 100%)}.away #nine,.menu #nine{opacity:1;visibility:visible;transform:none}
+#nine .g{display:grid;grid-template-columns:repeat(3,15px);gap:3px}#nine .g i{height:15px;background:#a59f8e;transition:background .5s,transform .5s;transform:scale(.72)}#nine .g i:nth-child(odd){clip-path:polygon(7% 0,100% 9%,94% 100%,0 92%)}#nine .g i:nth-child(even){clip-path:polygon(0 8%,94% 0,100% 94%,6% 100%)}#nine .g i.on{background:var(--c);transform:none}#nine b{font-weight:640;color:var(--ink);font-size:1rem;line-height:1.25;min-width:50px;text-align:center}#nine:focus-visible{outline-offset:-5px}
+#board{position:fixed;inset:0;z-index:15;background:#cbc5b6;padding:clamp(12px,1.8vw,26px);display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:clamp(7px,1vw,14px);padding-left:max(clamp(12px,1.8vw,26px),calc(var(--pad)/2 + 46px));visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}.menu #board{visibility:visible;opacity:1}
+#board a{background:var(--c);color:var(--i,#fff);text-decoration:none;padding:clamp(14px,2vw,30px);display:flex;flex-direction:column;justify-content:flex-end;position:relative;transform:translateY(-34px) rotate(var(--r));opacity:0;transition:transform .5s cubic-bezier(.3,1.35,.5,1),opacity .2s,filter .2s;transition-delay:0s}.menu #board a{transform:none;opacity:1;transition-delay:calc(var(--n)*34ms)}#board a:nth-child(odd){clip-path:polygon(1% 0,100% 1.6%,99% 100%,0 98.4%)}#board a:nth-child(even){clip-path:polygon(0 1.6%,99% 0,100% 98.4%,1% 100%)}#board a::before{content:"";position:absolute;inset:0;background:var(--grain);mix-blend-mode:soft-light;opacity:.7}#board a:hover{filter:brightness(1.1)}#board a:focus-visible{outline:4px solid #fff;outline-offset:-10px}
+#board b{font-size:clamp(1.15rem,2.7vw,2.5rem);line-height:1.02;font-weight:680;font-variation-settings:"FLAR" 100,"VOLM" 100;letter-spacing:-.015em;position:relative}#board small{font-size:1rem;margin-top:6px;position:relative}
+/* the list */
+#list{position:fixed;inset:0 0 0 auto;width:min(100%,460px);z-index:40;background:#fff;padding:28px clamp(20px,3vw,36px);display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .4s cubic-bezier(.2,.8,.3,1),visibility .4s;overflow:auto}.shop #list{transform:none;visibility:visible}#veil{position:fixed;inset:0;z-index:39;background:#14233f80;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}.shop #veil{opacity:1;visibility:visible}
+#list header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}#list header h2{font-size:2rem}.x{border:0;background:#eef1f0;min-height:44px;padding:0 16px;cursor:pointer;clip-path:var(--cut);font-weight:600}#items li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:16px 0;border-top:1px solid var(--line)}#items b{font-weight:640}#items p{font-size:1rem;grid-column:1}#items button{border:0;background:none;text-decoration:underline;cursor:pointer;padding:6px 0;font-size:1rem;justify-self:start;text-underline-offset:.2em}#items span{grid-column:2;grid-row:1;font-weight:640}
+#total{margin-top:auto;padding-top:20px}#total div{display:flex;justify-content:space-between;font-size:1.3rem;font-weight:680;border-top:3px solid var(--ink);padding-top:14px;margin-bottom:16px}#total .btn{width:100%}#total p{font-size:1rem;margin-top:12px}
+#open{border:0;background:none;cursor:pointer;font-weight:500;padding:8px 0;border-bottom:2px solid transparent}#open:hover{border-color:currentColor}
+#toast{position:fixed;left:50%;bottom:28px;z-index:45;transform:translate(-50%,170px);background:var(--ink);color:#fff;padding:13px 14px 13px 22px;display:flex;gap:18px;align-items:center;transition:transform .4s;clip-path:var(--cut);white-space:nowrap}.sum .btn{white-space:nowrap;flex:none}#toast.on{transform:translate(-50%,0)}#toast button{border:0;background:var(--gold);color:var(--ink);padding:8px 14px;cursor:pointer;font-weight:640}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:1100px){.steps{grid-template-columns:repeat(6,1fr)}.steps li{grid-column:span 2}.steps li:nth-child(n+4){grid-column:span 3}.steps li:nth-child(n+4) img{aspect-ratio:3/2}#quarry{grid-template-columns:repeat(3,1fr)}.classes,.try,.ask{grid-template-columns:1fr}.book{position:static}.see li:nth-child(n){grid-column:span 6}}
+@media(max-width:1200px) and (min-aspect-ratio:1/1){.stop>div{width:42vw}.panel{width:46vw!important}}
+@media(max-width:1380px),(max-aspect-ratio:1/1){#nine{left:auto;right:10px;bottom:auto;top:10px}#board{padding-top:96px!important;padding-left:clamp(12px,1.8vw,26px)!important}}
+@media(max-width:820px),(max-aspect-ratio:1/1){.top nav a{display:none}.stop,.stop.right{align-items:flex-end;justify-content:flex-start;padding:52vh var(--pad) 34px;padding-top:52svh}.stop.build{align-items:flex-end;padding:46svh var(--pad) 34px}.stop>div,.panel{width:100%!important;max-width:40rem}.stop p{font-size:1.09rem}.panel{width:100%!important}.gap{height:56vh}.panel .say{display:none}.panel{padding:20px 20px 22px}fieldset{margin-top:13px}legend,.lab{margin-bottom:6px}.pick,.pick.four,.pick.five{display:flex;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}.pick::-webkit-scrollbar{display:none}.pick label{flex:0 0 96px}.pick.five label{flex-basis:76px}.slide{margin-top:0}.sum{margin-top:10px;padding-top:12px}#names .panel>div:nth-of-type(1){margin-top:10px!important}.end{grid-template-columns:1fr}.facts{gap:6px 24px}}
+@media(max-width:620px){h1{font-size:clamp(2.3rem,11.6vw,2.9rem)}.steps{display:grid;grid-template-columns:1fr;gap:30px}.steps li:nth-child(n){grid-column:auto;display:grid;grid-template-columns:104px 1fr;gap:0 18px;align-items:start}.steps li:nth-child(n) img{aspect-ratio:4/5;grid-row:1/4}.steps h3{margin-top:4px}#quarry{grid-template-columns:repeat(2,1fr)}.see li:nth-child(n){grid-column:1/-1}.class{grid-template-columns:92px 1fr;align-items:start}#board small{display:none}#board b{font-size:1rem;letter-spacing:-.02em}#board a{padding:12px 9px}.facts dd{font-size:1.15rem}.sum .btn{padding-inline:1.1em}.days{grid-template-columns:repeat(4,1fr)}#toast{left:12px;right:12px;transform:translateY(170px);white-space:normal;justify-content:space-between}#toast.on{transform:none}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#made">Skip to how a floor is made</a>
+<picture id="poster" aria-hidden="true"><source media="(max-aspect-ratio:1/1)" srcset="img/poster-tall.jpg"><img src="img/poster.jpg" alt=""></picture>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="mark" href="#top" aria-label="Petroua, top of the page"><svg viewBox="0 0 34 34" aria-hidden="true"><path fill="#1d4a8f" d="M1 1 16 2 15 16 0 15z"/><path fill="#17707f" d="M19 0 33 2 34 15 18 16z"/><path fill="#f0b429" d="M0 19 15 18 16 33 2 34z"/><path fill="#b5321f" d="M18 19 33 18 32 34 19 33z"/></svg>Petroua</a>
+  <nav aria-label="Main"><a href="#floors">Floors</a><a href="#names">Nameplates</a><a href="#classes">Classes</a><a href="#stones">Stones</a><a href="#visit">Visit</a></nav>
+  <button id="open" type="button">Your list (<span data-count>0</span>)</button>
+</header>
+<main>
+<section class="stop" id="top"><div>
+  <h1>Floors that outlast the house</h1>
+  <p>Petroua is Cypriot Greek for a little stone. We cut them by hand in Paphos and lay them into floors, walls and front doors, in a town that still walks past mosaics from the 2nd century.</p>
+  <div class="row"><a class="btn red" href="#floors">Design a floor</a><a class="btn pale" href="#classes">Book a class</a></div>
+</div></section>
+<div class="gap"></div>
+<section class="stop right" id="stone"><div class="sheet">
+  <h2>Every stone sits a little crooked, on purpose</h2>
+  <p>We split each one with a hammer on a steel edge, so no two match. Then we tip each one a hair as it goes into the lime. A printed tile catches the light once. This catches it a few thousand times, and never the same way twice.</p>
+  <ul class="kinds"><li><i style="background:#dcd8ca"></i><span>Limestone and marble stay soft and matte.</span></li><li><i style="background:#24708a"></i><span>Glass goes deep and wet-looking, even bone dry.</span></li><li><i style="background:#d9a03a"></i><span>Gold is real leaf, sealed between two layers of glass.</span></li></ul>
+</div></section>
+<div class="gap"></div>
+<section class="stop" id="olive"><div>
+  <h2>An olive tree that never drops a leaf</h2>
+  <p>Leaves are the slow part. Each one is cut long and thin, then set at its own angle, so the whole crown turns from green to silver as you walk past it. That’s what an olive does in the wind.</p>
+  <dl class="facts"><div><dt>wide</dt><dd>2.4 m</dd></div><div><dt>stones</dt><dd>21,000</dd></div><div><dt>at the bench</dt><dd>11 days</dd></div></dl>
+</div></section>
+<div class="gap"></div>
+<section class="stop" id="dusk"><div>
+  <h2>Aphrodite’s Rock, ten minutes before dark</h2>
+  <p>Petra tou Romiou stands off the beach between Paphos and Limassol. In the old story, this is where Aphrodite came out of the sea. Drive out in the evening and the water really does do this, so we didn’t make up any of the colours.</p>
+  <dl class="facts"><div><dt>wide</dt><dd>3.1 m</dd></div><div><dt>stones</dt><dd>34,000</dd></div><div><dt>of them gold</dt><dd>1,900</dd></div></dl>
+  <div class="row"><a class="btn" href="#floors">Lay your own floor</a></div>
+</div></section>
+<div class="band" role="presentation"></div>
+<section class="solid" id="made">
+  <header class="head"><h2>How a floor gets made</h2><p>It’s the same five jobs it was under the Romans. We do have better lights and a kettle.</p></header>
+  <ol class="steps" id="steps"></ol>
+</section>
+<section class="solid olive" id="try">
+  <div class="try">
+    <canvas id="bench" width="1100" height="700" role="img" aria-label="A small panel with a fish drawn on wet lime, ready for stones"></canvas>
+    <div><h2>Go on, lay a few</h2><p style="margin-top:1.1rem">Pick a colour and drag across the wet lime. Stones follow your hand and won’t overlap, so work along the lines first and fill in after.</p>
+      <div class="tones" id="tones" role="group" aria-label="Stone colour"></div>
+      <div class="row"><button class="btn" type="button" id="finish">Finish it for me</button><button class="btn pale" type="button" id="wipe">Start again</button></div>
+      <p class="count" id="count" aria-live="polite">0 stones down</p></div>
+  </div>
+</section>
+<section class="solid white" id="stones">
+  <header class="head"><h2>What’s in the trays</h2><p>Twelve stones do nearly everything. Some come out of the Troodos hills above us. The marble has to be shipped in, because Cyprus has none of its own. It had to be shipped in for the Romans too.</p></header>
+  <div class="chips" id="kinds" role="group" aria-label="Show stones by finish"></div>
+  <ul id="quarry"></ul>
+</section>
+<section class="stop right build" id="floors"><div class="panel">
+  <h2>Design a floor</h2><p class="say">Choose a pattern and a set of stones. The floor beside you gets laid again each time.</p>
+  <fieldset><legend>Pattern</legend><div class="pick" id="design"></div></fieldset>
+  <fieldset><legend>Stones</legend><div class="pick four" id="palette"></div></fieldset>
+  <fieldset><legend>Size</legend><div class="slide"><label for="wide">Width</label><input type="range" id="wide" min="1" max="8" step=".5" value="3"><output for="wide" id="wo">3 m</output></div><div class="slide"><label for="deep">Length</label><input type="range" id="deep" min="1" max="10" step=".5" value="4"><output for="deep" id="do">4 m</output></div></fieldset>
+  <div class="sum"><p><span class="big" id="fprice">€0</span><span id="fnote"></span></p><button class="btn red" type="button" id="addfloor">Add to my list</button></div>
+</div></section>
+<section class="solid sea" id="classes">
+  <header class="head"><h2>Spend a morning hitting stones with a hammer</h2><p>Six people round one bench, all tools included. You leave with something heavy that you made yourself.</p></header>
+  <div class="classes"><div id="kindsof" role="group" aria-label="Choose a class"></div>
+    <form class="book" id="book"><h3 id="bname"></h3>
+      <fieldset><legend>Day</legend><div class="days" id="days"></div></fieldset>
+      <fieldset><legend>People</legend><div class="num"><button type="button" data-p="-1" aria-label="One person fewer">−</button><b id="people" aria-live="polite">2</b><button type="button" data-p="1" aria-label="One person more">+</button><span id="left"></span></div></fieldset>
+      <div class="sum"><p><span class="big" id="bprice"></span><span id="bnote"></span></p><button class="btn red" type="submit">Add to my list</button></div></form></div>
+</section>
+<section class="stop right build" id="names"><div class="panel">
+  <h2>Your name, laid in stone</h2><p class="say">For a front door, a boat shed or a very lucky cat. Type it and watch the stones move.</p>
+  <div style="margin-top:18px"><label class="lab" for="who">Name</label><input class="text" id="who" maxlength="11" autocomplete="off" spellcheck="false" placeholder="Eleni, or Ελένη" aria-describedby="whoh"><p class="hint" id="whoh">Up to 11 letters or numbers, in English or Greek.</p></div>
+  <fieldset><legend>Letters</legend><div class="pick five" id="ink"></div></fieldset>
+  <fieldset><legend>Behind them</legend><div class="pick four" id="ground"></div></fieldset>
+  <div class="sum"><p><span class="big" id="nprice"></span><span id="nnote"></span></p><button class="btn red" type="button" id="addname">Add to my list</button></div>
+</div></section>
+<div class="band" role="presentation"></div>
+<section class="solid" id="see">
+  <header class="head"><h2>Go and see the old ones first</h2><p>Four Roman houses sit inside one park by Paphos harbour, floors and all. Give it two hours, then drive to Kourion for the fifth.</p></header>
+  <ol class="see">
+    <li><img src="img/old1.jpg" width="380" height="380" loading="lazy" alt=""><h3>House of Dionysos</h3><p>A farmer hit it with his plough in 1962. Underneath were 556 square metres of floor, full of hunts, harvests and gods. By the entrance is an even older one, made of plain pebbles, showing the sea monster Scylla.</p><b>Look for: the pebbles</b></li>
+    <li><img src="img/old2.jpg" width="380" height="380" loading="lazy" alt=""><h3>House of Orpheus</h3><p>Soldiers digging air raid shelters found the house in 1942. The best floor stayed hidden until 1984: Orpheus playing his lyre to a circle of animals who seem to be listening.</p><b>Look for: the animal least impressed</b></li>
+    <li><img src="img/old3.jpg" width="380" height="380" loading="lazy" alt=""><h3>House of Theseus</h3><p>Theseus stands with his club, facing the Minotaur, inside a great circle of pattern.</p><b>Look for: the border, not the hero</b></li>
+    <li><img src="img/old4.jpg" width="380" height="380" loading="lazy" alt=""><h3>House of Aion</h3><p>Five scenes on one floor, from baby Dionysos to a beauty contest that Cassiopeia enters against the sea nymphs.</p><b>Look for: how small the stones get in the faces</b></li>
+    <li><img src="img/old5.jpg" width="380" height="380" loading="lazy" alt=""><h3>House of Eustolios, Kourion</h3><p>In the baths, a woman holds a ruler one Roman foot long. She is Ktisis, or Creation. A partridge has the panel next door.</p><b>Look for: the ruler</b></li>
+  </ol>
+  <div class="go"><p>Paphos Archaeological Park is open every day from 8:30, until 17:00 in winter and 19:30 from mid-April to mid-September. Entry is €4.50.</p><p>Hours and prices change, so check <a href="https://www.visitcyprus.com/" target="_blank" rel="noopener">visitcyprus.com</a> before you set off.</p></div>
+</section>
+<section class="solid white" id="ask"><div class="ask"><h2>Things people ask before they say yes</h2><div>
+  <details open><summary>Can it go in a bathroom, or outdoors?</summary><p>Yes to both. Stone and glass don’t mind water or sun. Outdoors we use a frost-proof bed and leave the gold out of anywhere people walk in shoes.</p></details>
+  <details><summary>Does it work with underfloor heating?</summary><p>It does, and it’s lovely. Stone warms slowly and stays warm. We just need the heating off for four weeks while the lime dries.</p></details>
+  <details><summary>Do you have to be in our house for months?</summary><p>No. We lay the floor face down on cloth in the studio, in numbered sheets, and bring it to you. Fitting a 12 square metre room takes three or four days.</p></details>
+  <details><summary>What if a stone comes loose?</summary><p>Send us a photo. We keep a jar of spares from every floor we lay, with your name on it, and one stone takes about ten minutes to fix.</p></details>
+  <details><summary>Can you mend an old floor?</summary><p>If it’s yours, yes. If it might be ancient, don’t touch it and call the Department of Antiquities. We mean it.</p></details>
+</div></div></section>
+<div class="band" role="presentation"></div>
+<section class="solid ink" id="visit"><div class="end">
+  <div><h2>The door is usually open</h2><p style="margin-top:1.2rem">We’re in the old town of Paphos, up the hill from the harbour. Follow the sound of tapping. If you bring a sketch, a photo or the measurements of a room, we’ll put the kettle on and get the trays out.</p><div class="row" style="margin-top:1.8rem"><a class="btn gold" href="#classes">Book a class</a></div></div>
+  <div><h3>Open</h3><dl><div><dt>Monday to Friday</dt><dd>9:00 to 17:00</dd></div><div><dt>Saturday</dt><dd>9:00 to 13:00</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl></div>
+  <div><h3>Getting here</h3><p>Ten minutes on foot from the municipal market. There’s a free car park behind it.</p><p>Coming from abroad? Paphos airport is about 20 minutes by car.</p></div>
+</div>
+<footer><p>Petroua is a concept project. The studio, its people, its prices and its classes are made up, and nothing on this site is really for sale. The old mosaics and the places are real.</p><p>Designed and built by <a href="https://portfolio1-hazel-seven.vercel.app" target="_blank" rel="noopener">Muhammad Aawaiz Ijaz</a></p></footer></section>
+</main>
+<nav id="board" aria-label="Sections" inert></nav>
+<button id="nine" type="button" aria-expanded="false" aria-controls="board"><span class="g" aria-hidden="true"></span><b>Menu</b></button>
+<div id="veil"></div>
+<aside id="list" aria-label="Your list" inert><header><h2>Your list</h2><button class="x" type="button" data-shut>Close</button></header><p id="none">Nothing here yet. Design a floor, spell a name or pick a class, and it’ll wait here for you.</p><ul id="items"></ul><div id="total" hidden><div><span>Total</span><span id="tot"></span></div><button class="btn red" type="button" id="send">Send as a sample request</button><p>This is a concept site, so nothing is charged and nothing gets sent.</p></div></aside>
+<div id="toast" role="status"><span></span><button type="button">See list</button></div>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
